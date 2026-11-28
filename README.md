@@ -15,4 +15,7 @@ Modo de uso:
     pip install nuitka
     pip install zstandard
     pip install datasets
-3. 
+3. Ejecutar: python compliar_exe.py
+4. Se generarán los archivos: modelo.joblib, matriz_confusion.png y resultados.csv, además de otros archivos que son parte del proceso de compilación.
+5. Finalizado el proceso, se generará el ejecutable DiagnosticoVentilador.exe
+6. Abrir el .exe y cargar una muestra de audio en formato .wav para predecir.
